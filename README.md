@@ -1,6 +1,6 @@
 # Aicy OpenAI Bridge
 
-为魅族 **Aicy 助手 13.2.0 和 13.2.1** 的「选择模式」菜单新增 **自定义 API**，使用你自己的 OpenAI 兼容 Chat Completions 服务。默认、WorkBuddy 等原有模式继续使用各自的接口。采用现代 **libxposed API 102**。
+为魅族 **Aicy 助手 13.2.0 和 13.2.1** 的「选择模式」菜单新增 **自定义 API**，使用你自己的 OpenAI 兼容 Chat Completions 服务。默认、WorkBuddy 等原有模式继续使用各自的接口。
 
 > **本项目是 AI 辅助氛围编程（Vibe Coding）的产物。** 代码、界面、测试和文档主要由 AI 根据维护者需求辅助生成、修改。
 >
